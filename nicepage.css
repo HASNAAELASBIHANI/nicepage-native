@@ -57,20 +57,15 @@ select {
     border: transparent;
     box-sizing: border-box 80px;
 }
-option {
-    color: black;
-    text-transform: capitalize;
-    font-size: 18px;
-    background-color: bisque;
+option   {
+    display: flex;
+    gap: 20px;
+    background-color: rgb(51, 51, 51);
+    font-size: 20px;
 }
-option:checked{
-    background-color: lightcoral;
-}
-option :hover {
-    color: darksalmon;
-}
-.option {
 
+.option li {
+      width: 100px;
 }
 
 
@@ -143,4 +138,204 @@ i a {
 }
 i a:hover {
     border-bottom: 1px solid grey;
+}
+/*parti 2 */
+.section-2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+   gap: 20px;
+}
+.section-2 h1 {
+    font-size: 60px;
+}
+.section-2 >p {
+    font-size: 22px;
+    width: 680px;
+    text-align: center;
+    line-height: 30px;
+}
+.div1-s2 {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    width: 75%;
+}
+.div1-s2 div {
+    width: 290px;
+    height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: solid 3px lightcoral;
+    border-radius: 50px;
+    color: white; 
+}
+.opacity {
+    background: rgba(0, 0, 0, 0.6);
+}
+.div1-s2 .sd1-s2 {
+    background-image: url(https://tse4.mm.bing.net/th/id/OIP.n1XbfxuAIuiwfpNbcgL14wHaKX?pid=ImgDet&w=159&h=223&c=7&o=7&rm=3) ;
+}
+.div1-s2 .sd2-s2 {
+    background-image: url(https://blog.gvtc.com/hs-fs/hubfs/GVTC_February2020/image/wifi-app---handbc62415c75fa6aee84f3ff00004a7f7e.jpg?width=200&height=219&name=wifi-app---handbc62415c75fa6aee84f3ff00004a7f7e.jpg);
+}
+.div1-s2 .sd3-s2{
+    background-image:url(https://tse2.mm.bing.net/th/id/OIP.1XQXTnFViVlaphhlaeClkAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3) ;
+}
+.div1-s2 .sd4-s2{
+    background-image: url(https://img.freepik.com/premium-vector/hand-hold-smartphone-with-green-shield-screen-web-access-security-concept_625536-2200.jpg?w=740);
+}
+.div1-s2 h2 {
+    padding: 20px;
+}
+.div1-s2 p {
+    width: 200px;
+    font-size: 18px;
+    text-align: center;
+    line-height: 30px;
+}
+.icons {
+    display: flex;
+    width: 1120px;
+    justify-content: space-between;
+    margin-bottom: -80px;
+    position:relative;
+
+}
+.section-2 i {
+     background:linear-gradient( rgb(240, 128, 128) ,rgb(240, 155, 155));
+     padding: 40px;
+     height: 20px;
+    border-radius: 80px;
+    color: white;
+}
+
+
+/*section3*/
+
+.section-3 {
+    display: flex;
+    align-items: center;
+     justify-content: center;
+    gap: 60px;
+    margin-top: 50px;
+}
+.div1-s3 {
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.div1-s3 h4 {
+    font-size: 20px;
+    color: lightcoral;
+}
+.div1-s3 h3 {
+    font-size: 60px;
+    font-weight: 600;
+}
+.div1-s3> p {
+    font-size: 20px;
+    line-height: 40px;
+}
+.div1-s3> p >a {
+    color: lightcoral;
+}
+.div1-s3> a {
+    background-color: lightcoral;
+    border-radius: 50px;
+    color: white;
+    text-transform: uppercase;
+    font-size: 16px;
+    padding: 20px 50px;
+    font-weight: 600;
+    width: 200px;
+}
+.div1-s3> a:hover{
+    background-color: black;
+}
+.sd1-s3 {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.sd1-s3 img {
+    width: 250px;
+    height: 300px;
+    border-radius: 50px;
+}
+ .sd1-s3 .para-s3 {
+    width: 300px;
+    font-size: 18px;
+    line-height: 25px;
+ }
+ .check {
+    display: flex;
+    gap: 10px;
+ }
+.check i {
+    color: lightcoral;
+}
+
+aside {
+    width:700px;
+    display: flex;
+    flex-direction: column;
+
+}
+aside img {
+    width: 400px;
+    height: 300px;
+    border-radius: 50px;
+}
+.div2-s3 {
+    width: 250px;
+    height: 200px;
+    background-color: lightcoral;
+    border-radius: 50px;
+    margin: -70px 50px 20px -60px ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+}
+ .div2-s3 p {
+    font-size: 20px;
+    font-weight: 700;
+    padding: 0px 0px 0px 30px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.div2-s3 h1 {
+    font-size: 50px;
+    padding: 10px 30px;
+}
+aside div img {
+    width: 50px;
+    height: 50px;
+    margin-left: -50px;
+}
+aside div {
+    display: flex;
+    gap: 30px;
+
+}
+aside div i {
+    font-size: 20px;
+    width: 300px;
+    line-height: 30px;
+}
+.i {
+    display: flex;
+    flex-direction: column;
+    gap :30px;
+}
+.i cite {
+    font-size: 18px;
+    font-weight: 600;
 }
