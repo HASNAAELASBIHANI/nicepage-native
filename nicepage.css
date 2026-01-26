@@ -223,7 +223,7 @@ i a:hover {
     display: flex;
     align-items: center;
      justify-content: center;
-    gap: 60px;
+    gap: 0px;
     margin-top: 50px;
 }
 .div1-s3 {
@@ -247,7 +247,7 @@ i a:hover {
 .div1-s3> p >a {
     color: lightcoral;
 }
-.div1-s3> a {
+.t-btn {
     background-color: lightcoral;
     border-radius: 50px;
     color: white;
@@ -257,7 +257,7 @@ i a:hover {
     font-weight: 600;
     width: 200px;
 }
-.div1-s3> a:hover{
+.t-btn:hover{
     background-color: black;
 }
 .sd1-s3 {
@@ -284,10 +284,10 @@ i a:hover {
 }
 
 aside {
-    width:700px;
+    width:600px;
     display: flex;
     flex-direction: column;
-
+    align-items: end;
 }
 aside img {
     width: 400px;
@@ -299,7 +299,7 @@ aside img {
     height: 200px;
     background-color: lightcoral;
     border-radius: 50px;
-    margin: -70px 50px 20px -60px ;
+    margin: -70px 250px 50px ;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -315,15 +315,19 @@ aside img {
     font-size: 50px;
     padding: 10px 30px;
 }
-aside div img {
+.div3-s3 >i {
     width: 50px;
     height: 50px;
-    margin-left: -50px;
-}
-aside div {
+    color: lightcoral;
     display: flex;
-    gap: 30px;
-
+    justify-content: center;
+    align-items: center;
+   font-size: 80px;
+}
+.div3-s3 {
+    display: flex;
+    gap: 50px;
+   margin-right: 60px;
 }
 aside div i {
     font-size: 20px;
@@ -338,4 +342,133 @@ aside div i {
 .i cite {
     font-size: 18px;
     font-weight: 600;
+}
+/*debut de section4*/
+
+.section-4{
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    background-color: #dbb5c0;
+    margin-top: 100px;
+}
+.div1-s4 {
+    width: 450px;
+    height: 450px;
+    border-radius: 50%;
+    background: linear-gradient(rgb(241, 93, 93) , lightcoral);
+    display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.div1-s4 img {
+    width: 350px;
+    height: 550px;
+}
+.div2-s4 {
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.div2-s4 h4 {
+    font-size: 26px;
+}
+.div2-s4 h1 {
+    font-size: 60px;
+}
+.div2-s4 p {
+    font-size: 22px;
+    width: 500px;
+    line-height: 35px;
+}
+.div2-s4> p >a {
+    border-bottom: solid #414040 1px;
+    color: black;
+}
+.sd1-s4 {
+    display: flex;
+    gap: 40px;
+}
+.sd1-s4 i {
+    color: rgb(245, 110, 110);
+}
+.sd1-s4> i {
+    font-size: 40px;
+}
+.sd1-s4 i i {
+    font-size: 35px;
+    margin-left: -21px;
+}
+.sd1-s4 em {
+    font-size: 20px;
+    width: 300px;
+    line-height: 30px;
+}
+.section-5 {
+    height: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.div1-s5 {
+    width: 550px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.div1-s5 h5 {
+    font-size: 26px;
+}
+.div1-s5 h1 {
+    font-size: 50px;
+}
+.div1-s5 >p {
+    font-size: 24px;
+}
+.div1-s5 >p >a {
+    color: black;
+    border-bottom: lightcoral solid 1px;
+}
+.div1-s5 >p >a:hover {
+    color: lightcoral;
+    border-bottom: solid 1px rgb(40, 40, 40);
+}
+.sd-s5 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-bottom: dotted 2px rgb(155, 154, 154);
+    padding-bottom: 30px;
+}
+.ssd1-s5 {
+    width: 65px;
+    height: 65px;
+    background: linear-gradient(rgb(233, 75, 75), lightcoral);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ssd1-s5 img {
+    width: 40px;
+    height: 40px;
+}
+.ssd2-s5 {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.ssd2-s5 h4 {
+    font-size: 26px;
+}
+.ssd2-s5 p {
+    font-size: 20px;
+    font-weight: 100;
+}
+.div2-s5 img {
+    width: 600px;
+    height: 700px;
 }
