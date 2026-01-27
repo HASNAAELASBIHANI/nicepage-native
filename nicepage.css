@@ -472,3 +472,51 @@ aside div i {
     width: 600px;
     height: 700px;
 }
+
+/*section 6 */
+.section-6 {
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    background-color:#2e2933 ;
+    color: white;
+}
+.div1-s6 img {
+    width: 500px;
+    height: 470px;
+    border-radius: 50px;
+}
+.div2-s6 {
+    width:400px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.div2-s6 h1 {
+    font-size: 50px;
+}
+.sdiv2-s6 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.valider {
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+}
+.valider i {
+    color: lightcoral;
+}
+.div2-s6 >p {
+    font-size: 20px;
+}
+.div2-s6 >p >a {
+    color: white;
+    border-bottom: solid 1px lightcoral;
+}
+.div2-s6 >p >a:hover {
+     border-bottom: solid 1px white;
+}
