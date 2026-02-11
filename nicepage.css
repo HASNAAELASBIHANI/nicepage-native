@@ -587,3 +587,39 @@ aside div i {
     align-items: center;
     gap: 50px;
 }
+.sd-s7 {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    height: 250px;
+    background-color: #dbb5c0;
+}
+.t1-s7 {
+    font-size: 70px;
+    text-align: center;
+    color: lightcoral;
+}
+.p-s7 {
+    font-size: 20px;
+    text-align: center;
+    width: 200px;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.p1-t2-s7{
+    font-style: italic;
+}
+.img-s7 {
+    display: flex;
+    gap: 30px;
+}
+.i-1-s7 {
+    width: 200px;
+}
+.i-end-s7 {
+    width: 600px;
+}
